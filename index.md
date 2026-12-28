@@ -8,10 +8,9 @@ I am a researcher, writer and photographer based in Amsterdam. I currently work 
 
 - [Workshop Measuring and mitigating bias in AI](https://amsterdamnlp.github.io/workshop/?ref=transponder.blog), Amsterdam, 2026. *Building a Community-Centred Harm Taxonomy for LLMs*.
 - [MilaNLP Coding Aperitivo](https://milanlproc.github.io/coding_aperitivo/?ref=transponder.blog), Milan, 2024. *Bits, Bats, and Bots: Deconstructing Gender in Language Technology*.
-- [The Human Side of AI](https://archive.workplacepride.org/category/techworkplacepride/?ref=transponder.blog), Workplace Pride, 2023. *AI through the lens of LGBT+ Identity.*
+- [The Human Side of AI](https://archive.workplacepride.org/category/techworkplacepride/?ref=transponder.blog), Workplace Pride, 2023. *AI through the lens of LGBT+ Identity.* [PDF](https://github.com/bastings/bastings.github.io/blob/e3831da04a1eb4fa31b1c3259fc9ebabd5554378/pdf/AI_through_the_lens_of_LGBTQI_identity.pdf)
 - [DEI in Tech Summit](https://events.techleap.nl/dei-in-tech-summit?ref=transponder.blog), 2023. *Towards Gender-Fair Language Technology.*
 
-[Slides: AI through the lens of LGBTQI+ identity (PDF, 3 MB)](https://www.transponder.blog/content/files/2026/12/AI_through_the_lens_of_LGBTQI_identity.pdf)
 
 ## Highlighted publications
 
