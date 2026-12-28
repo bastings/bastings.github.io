@@ -2,7 +2,7 @@
 
 ## Hi there!
 
-I am a researcher, writer and photographer based in Amsterdam. I currently work part-time at Google DeepMind, researching equitable language technology, focusing on topics such as gender bias, fairness, cultural alignment, interpretability, and social impact (especially on marginalized groups). Alongside my research, I write articles on [Transponder](https://transponder.blog/) on feminism and technology, and study photography at Fotoacademie. You can find my photography on [bastings.art](https://bastings.art/).
+I am a researcher, writer and photographer based in Amsterdam. I currently work part-time at Google DeepMind, researching equitable language technology, focusing on topics such as gender bias, fairness, cultural alignment, interpretability, and social impact. Alongside my research, I write articles on [Transponder](https://transponder.blog/) on feminism and technology, and study photography at Fotoacademie. You can find my photography on [bastings.art](https://bastings.art/).
 
 ## Highlighted talks
 
