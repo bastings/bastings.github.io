@@ -2,5 +2,5 @@ remote_theme: pages-themes/cayman@v0.2.0
 plugins:
 - jekyll-remote-theme # add this line to the plugins list if you already have one
 title: Jasmijn Bastings
-description: Jasmijn Bastings' Homepage
-show_downloads: "false"
+description: Jasmijn Bastings' Academic Website
+show_downloads: false
