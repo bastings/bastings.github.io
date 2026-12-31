@@ -34,7 +34,7 @@ I am a researcher, writer and photographer based in Amsterdam. I currently work 
 
 - [Joey NMT](https://github.com/joeynmt/joeynmt?ref=transponder.blog) (**>700 stars**): a Machine Translation framework developed in simple PyTorch for educational purposes, with (at the time of release) state-of-the-art results (benchmarked against Amazon Translate).
 - [Learning Interpretability Tool](https://github.com/PAIR-code/lit?ref=transponder.blog) (LIT, **>3700 stars**): a visual, interactive ML model-understanding tool that supports text, image, and tabular data.
-- [The Annotated Encoder-Decoder](https://bastings.github.io/annotated_encoder_decoder/?ref=transponder.blog) (Blog post with code explaining how to build a simple neural machine translation (NMT) system using recurrent neural networks (RNN/LSTM/GRU). ([Colab](https://colab.research.google.com/github/bastings/annotated_encoder_decoder/blob/master/annotated_encoder_decoder.ipynb?ref=transponder.blog))
+- [The Annotated Encoder-Decoder](https://bastings.github.io/annotated_encoder_decoder/?ref=transponder.blog): A blog post with code explaining how to build a simple neural machine translation (NMT) system using recurrent neural networks (RNN/LSTM/GRU). ([[Colab]](https://colab.research.google.com/github/bastings/annotated_encoder_decoder/blob/master/annotated_encoder_decoder.ipynb?ref=transponder.blog))
 
 ## All publications
 
